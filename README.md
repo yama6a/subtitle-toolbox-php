@@ -248,3 +248,4 @@ MIT, see [LICENSE](LICENSE). Material from third parties keeps its own license, 
 ## Credits
 The PHP libraries [mantas-done/subtitles](https://github.com/mantas-done/subtitles) and [captioning/captioning](https://github.com/captioning/captioning) shaped this library. Their formats, test files and user reports guided many decisions here. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) lists every file copied from other projects.
 
+
