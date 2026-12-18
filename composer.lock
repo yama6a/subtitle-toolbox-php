@@ -1689,16 +1689,16 @@
         },
         {
             "name": "yama6a/php-glyph-ocr",
-            "version": "2.0.9",
+            "version": "2.0.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yama6a/php-glyph-ocr.git",
-                "reference": "79c215e533fd8374b2deffb5b34fc705a1a0c194"
+                "reference": "584bf5498a0e49df48d4258377b4b164ef785d67"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yama6a/php-glyph-ocr/zipball/79c215e533fd8374b2deffb5b34fc705a1a0c194",
-                "reference": "79c215e533fd8374b2deffb5b34fc705a1a0c194",
+                "url": "https://api.github.com/repos/yama6a/php-glyph-ocr/zipball/584bf5498a0e49df48d4258377b4b164ef785d67",
+                "reference": "584bf5498a0e49df48d4258377b4b164ef785d67",
                 "shasum": ""
             },
             "require": {
@@ -1736,8 +1736,8 @@
                 "issues": "https://github.com/yama6a/php-glyph-ocr/issues",
                 "source": "https://github.com/yama6a/php-glyph-ocr"
             },
-            "time": "2026-12-16T05:21:21+00:00",
-            "published-time": "2026-12-16T05:21:53+00:00"
+            "time": "2026-12-17T05:21:42+00:00",
+            "published-time": "2026-12-17T05:22:01+00:00"
         }
     ],
     "aliases": [],
